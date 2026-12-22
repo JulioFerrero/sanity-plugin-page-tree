@@ -2,7 +2,7 @@ import { Box, Button, Card, Dialog, Flex, Spinner, Stack, Text } from '@sanity/u
 import { Theme } from '@sanity/ui/theme';
 import { useMemo, useState } from 'react';
 import { ObjectInputProps, ReferenceValue, SanityDocument, set, unset, useFormValue } from 'sanity';
-import styled from 'styled-components';
+import { styled } from 'styled-components';
 
 import { findPageTreeItemById, flatMapPageTree } from '../helpers/page-tree';
 import { useOptimisticState } from '../hooks/useOptimisticState';

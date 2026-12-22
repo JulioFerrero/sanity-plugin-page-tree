@@ -11,7 +11,7 @@
   "compilerOptions": {
     "rootDir": ".",
     "outDir": "./dist",
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "module": "preserve",
     "noEmit": true
   }

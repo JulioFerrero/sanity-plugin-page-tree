@@ -2,11 +2,10 @@
   "compilerOptions": {
     "moduleResolution": "bundler",
     "target": "esnext",
-    "module": "esnext",
+    "module": "preserve",
     "lib": ["DOM", "DOM.Iterable", "ESNext"],
     "esModuleInterop": true,
     "strict": true,
-    "downlevelIteration": true,
     "declaration": true,
     "allowSyntheticDefaultImports": true,
     "skipLibCheck": true,
