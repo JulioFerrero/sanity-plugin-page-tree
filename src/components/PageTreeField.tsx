@@ -1,4 +1,5 @@
-import { FormField, ObjectFieldProps, ReferenceValue } from 'sanity';
+import { ObjectFieldProps, ReferenceValue } from 'sanity';
+import { FormField } from 'sanity/_dangerously_use_private_internals_that_do_not_follow_semver/lazy';
 
 import { PageTreeConfig } from '../types';
 import { PageTreeInput } from './PageTreeInput';

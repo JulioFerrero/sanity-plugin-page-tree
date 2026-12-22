@@ -6,6 +6,10 @@
     "sanity",
     "sanity-plugin"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JulioFerrero/sanity-plugin-page-tree.git"
+  },
   "type": "module",
   "license": "MIT",
   "author": "Djovanni Tehubijuluw <djovanni@q42.nl>",
@@ -26,39 +30,27 @@
   "exports": {
     ".": {
       "source": "./src/index.ts",
-      "import": "./dist/index.js",
-      "require": "./dist/index.cjs",
       "default": "./dist/index.js"
     },
     "./client": {
       "source": "./src/client.ts",
-      "import": "./dist/client.js",
-      "require": "./dist/client.cjs",
       "default": "./dist/client.js"
     },
     "./next": {
       "source": "./src/next.ts",
-      "import": "./dist/next.js",
-      "require": "./dist/next.cjs",
       "default": "./dist/next.js"
     },
     "./presentation-mode": {
       "source": "./src/presentation-mode.ts",
-      "import": "./dist/presentation-mode.js",
-      "require": "./dist/presentation-mode.cjs",
       "default": "./dist/presentation-mode.js"
     },
     "./package.json": "./package.json"
   },
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
     "dist",
-    "sanity.json",
     "src",
-    "client.js",
-    "v2-incompatible.js"
+    "client.js"
   ],
   "sideEffects": false,
   "browserslist": "extends @sanity/browserslist-config",
@@ -78,18 +70,18 @@
   },
   "dependencies": {
     "@sanity/icons": "^3.7.4",
-    "@sanity/incompatible-plugin": "^1.0.4",
     "@sanity/ui": "^4.2.1",
     "@sanity/uuid": "^3.0.2",
     "lodash": "^4.17.21",
-    "next-sanity": "^13.3.4",
+    "next-sanity": "^13.5.2",
     "rxjs": "^7.8.2",
-    "sanity-plugin-utils": "^2.0.18"
+    "sanity-plugin-utils": "^3.0.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.2",
-    "@sanity/pkg-utils": "^10.3.4",
-    "@sanity/plugin-kit": "^4.0.20",
+    "@sanity/browserslist-config": "^1.0.5",
+    "@sanity/pkg-utils": "^14.3.7",
+    "@sanity/plugin-kit": "^12.2.0",
     "@types/lodash": "^4.17.23",
     "@types/react": "^19.2.10",
     "@vitejs/plugin-react": "^5.1.2",
@@ -102,31 +94,43 @@
     "npm-run-all": "^4.1.5",
     "prettier": "^3.8.1",
     "prettier-plugin-packagejson": "^3.0.0",
-    "react": "^19.2.4",
-    "react-dom": "^19.2.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "rimraf": "^6.1.2",
-    "sanity": "^6.15.0",
-    "typescript": "^5.9.3",
+    "sanity": "^7.1.0",
+    "typescript": "^6.0.3",
     "typescript-eslint": "^8.54.0",
     "vitest": "^4.0.18"
   },
   "peerDependencies": {
-    "react": "^18 || ^19",
-    "sanity": "^6",
-    "styled-components": "^5 || ^6"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
+    "styled-components": "^6.1.15"
   },
   "volta": {
-    "node": "22.15.1"
+    "node": "24.24.0"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12"
   },
   "sanityPlugin": {
     "verifyPackage": {
       "eslintImports": false,
       "scripts": false,
       "nodeEngine": false,
-      "tsconfig": false
+      "tsconfig": false,
+      "bannedFiles": false,
+      "oxfmt": false,
+      "oxlint": false
+    }
+  },
+  "publishConfig": {
+    "exports": {
+      ".": "./dist/index.js",
+      "./client": "./dist/client.js",
+      "./next": "./dist/next.js",
+      "./presentation-mode": "./dist/presentation-mode.js",
+      "./package.json": "./package.json"
     }
   }
 }

@@ -5,7 +5,7 @@ import { MouseEvent } from 'react';
 import { useMemo, useState } from 'react';
 import { useRouter } from 'sanity/router';
 import { usePaneRouter } from 'sanity/structure';
-import styled from 'styled-components';
+import { styled } from 'styled-components';
 
 import { getLanguageFieldName, getRootPageSlug } from '../helpers/config';
 import { flatMapPageTree } from '../helpers/page-tree';
